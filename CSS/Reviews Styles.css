@@ -1,0 +1,29 @@
+.review-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.star {
+    font-size: 1.2rem;
+    color: #ddd;
+    cursor: pointer;
+}
+.star.checked {
+    color: #f6b01e;
+}
+
+.Review-btn{
+    padding: 6px 20px;
+    border-radius: 50px;
+    font-size: 20px;
+    border: 2px solid #3b1d0a;
+    transition: 0.3s;
+    background-color: #3b1d0a;
+    color: white;
+}
+.Review-btn:hover{
+    background-color: white;
+    color: #3b1d0a;
+}

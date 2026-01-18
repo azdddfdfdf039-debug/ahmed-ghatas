@@ -1,0 +1,40 @@
+/* Form Container */
+.form-container {
+    padding: 25px;
+    border: 2px solid #c49b63;
+    border-radius: 15px;
+    background-color: #fffdf7;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/*  Thank You Box */
+.thank-box {
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px dashed #8b5e34;
+    border-radius: 12px;
+    background-color: #fffdf7;
+}
+.thank-box p {
+    opacity: 0.5;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    color: #3a2f2f;
+    line-height: 1.6;
+    margin: 0px;
+}
+
+.form-btn{
+    padding: 6px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 16px;
+    border: 2px solid #3b1d0a;
+    transition: 0.3s;
+    background-color: #3b1d0a;
+    color: white;
+}
+.form-btn:hover{
+    background-color: white;
+    color: #3b1d0a;
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="CSS/Global Styles.css">
+    <link rel="stylesheet" href="CSS/Menu styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-md">
+        <div class="container-fluid">
+            <a class="navbar-brand logo" href="index.html">Coffee</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-sm-2 mb-md-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="reviews.html">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-light" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="header-bg">
+        <h1>Our Coffee Menu</h1>
+    </div>
+
+    <!-- Menu -->
+    <div class="container mb-5">
+        <div class="row g-4">
+
+            <!-- Espresso -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card">
+                    <img src="Images/Espresso-coffee.webp" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Espresso</h5>
+                        <p class="card-text">Rich and bold single shot espresso.</p>
+                        <p class="fw-bold">50</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cappuccino -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card">
+                    <img src="Images/Cappuccino.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Cappuccino</h5>
+                        <p class="card-text">Creamy milk foam with espresso base.</p>
+                        <p class="fw-bold">65</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Latte -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card">
+                    <img src="Images/Latte.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Latte</h5>
+                        <p class="card-text">Smooth espresso mixed with steamed milk.</p>
+                        <p class="fw-bold">60</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Iced Coffee -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card">
+                    <img src="Images/Iced Coffee.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Iced Coffee</h5>
+                        <p class="card-text">Cold brewed coffee served with ice.</p>
+                        <p class="fw-bold">80</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mocha -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card">
+                    <img src="Images/Mocha.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Mocha</h5>
+                        <p class="card-text">Chocolate + espresso + milk.</p>
+                        <p class="fw-bold">70</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hot Chocolate -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card">
+                    <img src="Images/Hot Chocolate.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Hot Chocolate</h5>
+                        <p class="card-text">Warm sweet chocolate drink topped with cream.</p>
+                        <p class="fw-bold"><del>100</del> 90 </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    
+</body>
+</html>
